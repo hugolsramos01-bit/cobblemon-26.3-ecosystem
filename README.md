@@ -21,6 +21,7 @@
 | [Raid Dens](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port) | Cooperative raid encounters | 0.14.4 source candidate |
 | [RCT API](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port) | Trainer battle and progression API | Source candidate |
 | [Radical Cobblemon Trainers](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port) | Trainers and progression | Source candidate |
+| [Mega Showdown](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port) | Mega Evolution and other battle mechanics | 1.3.1 source candidate; public 1.8.4 combination unverified |
 
 **Source candidate** means code can be reviewed and built; it does not mean a
 published installer or finished multiplayer compatibility exists. Check each

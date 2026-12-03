@@ -12,6 +12,7 @@ mundos antes de testar.
 | [Raid Dens](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port) | Raids cooperativas | Código 0.14.4 experimental |
 | [RCT API](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port) | API de treinadores e progressão | Código experimental |
 | [RCT Mod](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port) | Treinadores e progressão | Código experimental |
+| [Mega Showdown](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port) | Mega Evolução e outras mecânicas de batalha | Código 1.3.1 experimental; combinação pública 1.8.4 não validada |
 
 Os repositórios apresentam código para análise e compilação. **Isso ainda não
 significa que exista um instalador público ou que todas as combinações tenham
