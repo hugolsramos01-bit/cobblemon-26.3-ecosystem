@@ -8,14 +8,15 @@ mundos antes de testar.
 | Projeto | Função | Estado público |
 | --- | --- | --- |
 | [Cobblemon](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/tree/fabric/26.3-cobblemon-1.8.4) | Pokémon, batalhas e exploração | Código 1.8.4 experimental |
-| [Asymmetric Battles API](https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port) | Formatos de batalha para addons | Código 1.5.1 experimental |
-| [Raid Dens](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port) | Raids cooperativas | Código 0.14.4 experimental |
+| [Asymmetric Battles API](https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port) | Formatos de batalha para addons | [Pré-release 1.5.1](https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port/releases/tag/asymmetric-1.5.1-26.3-dev.1) |
+| [Raid Dens](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port) | Raids cooperativas | [Pré-release 0.14.4](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port/releases/tag/raiddens-0.14.4-26.3-dev.3) |
 | [RCT API](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port) | API de treinadores e progressão | Código experimental |
 | [RCT Mod](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port) | Treinadores e progressão | Código experimental |
-| [Mega Showdown](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port) | Mega Evolução e outras mecânicas de batalha | Código 1.3.1 experimental; combinação pública 1.8.4 não validada |
+| [Mega Showdown](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port) | Mega Evolução e outras mecânicas de batalha | [Pré-release 1.3.1](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port/releases/tag/mega-1.3.1-26.3-dev.1); combinação pública 1.8.4 não validada |
+| [Addon Aventura](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public) | Santuários, ginásios e encontros | Código 0.7.0 experimental |
 
 Os repositórios apresentam código para análise e compilação. **Isso ainda não
-significa que exista um instalador público ou que todas as combinações tenham
+significa que exista um instalador público completo ou que todas as combinações tenham
 sido testadas.** Consulte requisitos, licença e resultados de teste em cada
 projeto. Os componentes têm licenças diferentes; código disponível não significa
 que todos usem uma licença open source equivalente.
@@ -25,7 +26,8 @@ precisa da RCT API. Cliente e servidor precisam de builds compatíveis e, quando
 indicado no projeto, exatamente iguais. Os arquivos feitos para 1.21.1 não são
 intercambiáveis com os ports 26.3.
 
-O **Aventura**, com estruturas, encontros e addons, ainda está em integração.
+O [**addon Aventura**](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public)
+tem código público; o modpack com estruturas, encontros e addons ainda está em integração.
 Seus pacotes privados de teste não são uma versão pública e não incorporam
 automaticamente cada atualização dos repositórios acima. A distribuição pública
 precisa fixar e validar o conjunto de versões do cliente e do servidor.
