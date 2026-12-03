@@ -7,17 +7,17 @@ mundos antes de testar.
 
 | Projeto | Função | Estado público |
 | --- | --- | --- |
-| [Cobblemon](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/tree/fabric/26.3-cobblemon-1.8.4) | Pokémon, batalhas e exploração | Código 1.8.4 experimental |
+| [Cobblemon](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/tree/fabric/26.3-cobblemon-1.8.4) | Pokémon, batalhas e exploração | [Pré-release 1.8.4](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/releases/tag/cobblemon-1.8.4-26.3-dev.1) |
 | [Asymmetric Battles API](https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port) | Formatos de batalha para addons | [Pré-release 1.5.1](https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port/releases/tag/asymmetric-1.5.1-26.3-dev.1) |
 | [Raid Dens](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port) | Raids cooperativas | [Pré-release 0.14.4](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port/releases/tag/raiddens-0.14.4-26.3-dev.3) |
-| [RCT API](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port) | API de treinadores e progressão | Código experimental |
-| [RCT Mod](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port) | Treinadores e progressão | Código experimental |
+| [RCT API](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port) | API de treinadores e progressão | [Pré-release 0.16.2](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port/releases/tag/rctapi-0.16.2-26.3-public.1) |
+| [RCT Mod](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port) | Treinadores e progressão | [Pré-release 0.19.2](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port/releases/tag/rctmod-0.19.2-26.3-public.1) |
 | [Mega Showdown](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port) | Mega Evolução e outras mecânicas de batalha | [Pré-release 1.3.1](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port/releases/tag/mega-1.3.1-26.3-dev.1); combinação pública 1.8.4 não validada |
-| [Addon Aventura](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public) | Santuários, ginásios e encontros | Código 0.7.0 experimental |
+| [Addon Aventura](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public) | Santuários, ginásios e encontros | [Pré-release 0.7.0](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public/releases/tag/aventura-0.7.0-26.3-dev.1) |
 
-Os repositórios apresentam código para análise e compilação. **Isso ainda não
-significa que exista um instalador público completo ou que todas as combinações tenham
-sido testadas.** Consulte requisitos, licença e resultados de teste em cada
+Os repositórios apresentam código e pré-releases para teste. **Isso ainda não
+significa que o modpack tenha sido validado em todas as situações.** Consulte
+requisitos, licença e resultados de teste em cada
 projeto. Os componentes têm licenças diferentes; código disponível não significa
 que todos usem uma licença open source equivalente.
 
@@ -27,10 +27,11 @@ indicado no projeto, exatamente iguais. Os arquivos feitos para 1.21.1 não são
 intercambiáveis com os ports 26.3.
 
 O [**addon Aventura**](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public)
-tem código público; o modpack com estruturas, encontros e addons ainda está em integração.
-Seus pacotes privados de teste não são uma versão pública e não incorporam
-automaticamente cada atualização dos repositórios acima. A distribuição pública
-precisa fixar e validar o conjunto de versões do cliente e do servidor.
+tem código público e uma [pré-release experimental do modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.1).
+O `.mrpack` fixa 19 downloads públicos; o conjunto iniciou em servidor dedicado
+sem jogadores. Ainda faltam validar importação no launcher, jogo no cliente e
+multiplayer autenticado. Os pacotes privados de teste são separados e não
+incorporam automaticamente cada atualização pública.
 
 O código público do Cobblemon não contém os áudios privados de Pokémon. Quem
 tiver áudios que possa usar pode seguir o [guia opcional de sons ambientes](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/blob/fabric/26.3-cobblemon-1.8.4/docs/custom-pokemon-ambience.md).
