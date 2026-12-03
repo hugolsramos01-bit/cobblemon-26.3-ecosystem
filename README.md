@@ -4,7 +4,7 @@
 
 **A shared starting point for an experimental Fabric adventure.**
 
-[The ports](#the-ports) · [Getting started](#getting-started) · [The adventure pack](#the-adventure-pack) · [Help improve it](#help-improve-it)
+[The ports](#the-ports) · [Getting started](#getting-started) · [The adventure pack](#the-adventure-pack) · [Help improve it](#help-improve-it) · [Português](README.pt-BR.md)
 
 </div>
 
