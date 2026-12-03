@@ -1,0 +1,77 @@
+<div align="center">
+
+# Cobblemon · 26.3 community ports
+
+**A shared starting point for an experimental Fabric adventure.**
+
+[The ports](#the-ports) · [Getting started](#getting-started) · [The adventure pack](#the-adventure-pack) · [Help improve it](#help-improve-it)
+
+</div>
+
+> These are **unofficial community ports**, built on the work of their original
+> authors. They are experimental, are not endorsed by the original teams, and
+> may change or break worlds. Keep backups and test with a separate instance.
+
+## The ports
+
+| Project | What it adds | Current public status |
+| --- | --- | --- |
+| [Cobblemon](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/tree/fabric/26.3-cobblemon-1.8.4) | Pokémon, battles and exploration | 1.8.4 source candidate |
+| [Asymmetric Battles API](https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port) | Battle formats used by addons | 1.5.1 source candidate |
+| [Raid Dens](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port) | Cooperative raid encounters | 0.14.4 source candidate |
+| [RCT API](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port) | Trainer battle and progression API | Source candidate |
+| [Radical Cobblemon Trainers](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port) | Trainers and progression | Source candidate |
+
+**Source candidate** means code can be reviewed and built; it does not mean a
+published installer or finished multiplayer compatibility exists. Check each
+repository for its precise dependencies, test results, license and releases.
+These projects have different licenses: source availability does not imply
+that every component is open source under the same terms.
+
+## Getting started
+
+The ports target **Minecraft Java 26.3**, **Fabric** and **Java 25**. Use the
+exact loader, API and addon versions documented by the individual project.
+For a server, every player and the server need matching builds; older 1.21.1
+mods cannot be assumed compatible. At this stage, public release downloads and
+a fully verified public pack are not yet available: some projects require
+building from source and setting up local dependencies.
+
+The [Cobblemon port](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/tree/fabric/26.3-cobblemon-1.8.4)
+is the base. Raid Dens also needs the compatible Asymmetric Battles port; RCT
+requires RCT API. Consult each project's README before combining versions.
+
+## The adventure pack
+
+Aventura is an integrated adventure and modpack under development, with
+structures, encounters and compatible addons. Its private test packages are
+not a public release, and do not automatically include the latest public port
+commits. A future public package needs a pinned, tested client/server set and
+appropriate per-component distribution metadata.
+
+The public Cobblemon source does not include private Pokémon audio. If you
+have audio you are permitted to use, the
+[optional ambience guide](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/blob/fabric/26.3-cobblemon-1.8.4/docs/custom-pokemon-ambience.md)
+explains how to supply it yourself.
+
+## Help improve it
+
+Report a reproducible issue in the repository responsible for the affected
+mod. Include Minecraft, Fabric, Java and exact mod versions, whether it happens
+in single-player or on a dedicated server, and steps to reproduce. Attach logs
+or screenshots after removing account information and private files. Use this
+repository for questions spanning several ports or the future integrated pack.
+
+Automated tests cover selected scenarios; real-player multiplayer and some
+cross-mod combinations still need testing. Please distinguish a source-build
+result from a test of a released artifact.
+
+## Credits
+
+Cobblemon is created by the [Cobblemon Team](https://gitlab.com/cable-mc/cobblemon).
+Raid Dens and Asymmetric Battles are by [necro50n3 and contributors](https://github.com/necro50n3).
+Radical Cobblemon Trainers and its API are by [HDainester and contributors](https://gitlab.com/srcmc/rct).
+Each port retains the original project's notices; consult the individual
+repositories for complete attribution and license terms.
+
+Status last reviewed: 2 December 2026.
