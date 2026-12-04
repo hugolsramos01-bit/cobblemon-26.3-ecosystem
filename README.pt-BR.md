@@ -11,8 +11,8 @@ mundos antes de testar.
 | [Asymmetric Battles API](https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port) | Formatos de batalha para addons | [Pré-release 1.5.1](https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port/releases/tag/asymmetric-1.5.1-26.3-dev.1) |
 | [Raid Dens](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port) | Raids cooperativas | [Pré-release 0.14.4](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port/releases/tag/raiddens-0.14.4-26.3-dev.3) |
 | [RCT API](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port) | API de treinadores e progressão | [Pré-release 0.16.2](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port/releases/tag/rctapi-0.16.2-26.3-public.1) |
-| [RCT Mod](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port) | Treinadores e progressão | [Pré-release 0.19.2](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port/releases/tag/rctmod-0.19.2-26.3-public.1) |
-| [Mega Showdown](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port) | Mega Evolução e outras mecânicas de batalha | [Pré-release 1.3.1](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port/releases/tag/mega-1.3.1-26.3-dev.1); combinação pública 1.8.4 não validada |
+| [RCT Mod](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port) | Treinadores e progressão | [Pré-release 0.19.2](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port/releases/tag/rctmod-0.19.2-26.3-public.2) |
+| [Mega Showdown](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port) | Mega Evolução e outras mecânicas de batalha | [Pré-release 1.3.1](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port/releases/tag/mega-1.3.1-26.3-dev.2); cliente/servidor offline iniciaram; gameplay pendente |
 | [Addon Aventura](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public) | Santuários, ginásios e encontros | [Pré-release 0.7.0](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public/releases/tag/aventura-0.7.0-26.3-dev.1) |
 
 Os repositórios apresentam código e pré-releases para teste. **Isso ainda não
@@ -27,10 +27,10 @@ indicado no projeto, exatamente iguais. Os arquivos feitos para 1.21.1 não são
 intercambiáveis com os ports 26.3.
 
 O [**addon Aventura**](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public)
-tem código público e uma [pré-release experimental do modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.1).
-O `.mrpack` fixa 19 downloads públicos; o conjunto iniciou em servidor dedicado
-sem jogadores. Ainda faltam validar importação no launcher, jogo no cliente e
-multiplayer autenticado. Os pacotes privados de teste são separados e não
+tem código público e uma [pré-release experimental do modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.2).
+O `.mrpack` fixa 19 downloads públicos; um cliente offline externo conectou
+e carregou 1.559 treinadores. Ainda faltam validar a importação no launcher,
+o jogo no cliente e o multiplayer autenticado. Os pacotes privados de teste são separados e não
 incorporam automaticamente cada atualização pública.
 
 O código público do Cobblemon não contém os áudios privados de Pokémon. Quem
