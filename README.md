@@ -59,7 +59,8 @@ with Prism Launcher 12.0.0 and its 19 downloads matched their hashes. The
 imported client joined a local offline server, received the trainer snapshot
 and selected a starter. Public.3 updates RCT to fix malformed trainer ID
 render crashes, verified with the pack in a separate client and server. The public.3 `.mrpack` was also imported in Prism and all 19 JARs matched
-their hashes. Full trainer battles, Mega, raids and authenticated
+their hashes. The imported client selected a starter, started a trainer battle,
+played a turn and forfeited. Trainer victories, Mega, raids and authenticated
 multiplayer remain unverified in this installation. Private test packages are separate and do not
 automatically include the latest public port commits.
 
