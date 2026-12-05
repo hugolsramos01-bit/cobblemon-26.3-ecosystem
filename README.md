@@ -20,7 +20,7 @@
 | [Asymmetric Battles API](https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port) | Battle formats used by addons | [1.5.1 pre-release](https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port/releases/tag/asymmetric-1.5.1-26.3-dev.1) |
 | [Raid Dens](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port) | Cooperative raid encounters | [0.14.4 pre-release](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port/releases/tag/raiddens-0.14.4-26.3-dev.3) |
 | [RCT API](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port) | Trainer battle and progression API | [0.16.2 pre-release](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port/releases/tag/rctapi-0.16.2-26.3-public.1) |
-| [Radical Cobblemon Trainers](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port) | Trainers and progression | [0.19.2 pre-release](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port/releases/tag/rctmod-0.19.2-26.3-public.2) |
+| [Radical Cobblemon Trainers](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port) | Trainers and progression | [0.19.2 pre-release](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port/releases/tag/rctmod-0.19.2-26.3-public.3) |
 | [Mega Showdown](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port) | Mega Evolution and other battle mechanics | [1.3.1 pre-release](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port/releases/tag/mega-1.3.1-26.3-dev.2); offline client/server startup verified; gameplay pending |
 | [Aventura addon](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public) | Sanctuaries, gyms and encounters | [0.7.0 pre-release](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public/releases/tag/aventura-0.7.0-26.3-dev.1) |
 
@@ -32,7 +32,7 @@ that every component is open source under the same terms.
 
 ## Getting started
 
-**Want the complete adventure?** Start with the [Aventura modpack release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.2)
+**Want the complete adventure?** Start with the [Aventura modpack release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.3)
 and its [installation guide](https://github.com/hugolsramos01-bit/aventura-modpack-26.3#install).
 For a single mod, choose its release from the table above and follow its own
 dependency instructions. The Aventura addon and the assembled modpack are
@@ -52,12 +52,14 @@ requires RCT API. Consult each project's README before combining versions.
 ## The adventure pack
 
 Aventura is an [addon with public source](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public)
-and an [experimental public modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.2).
-The `.mrpack` pins 19 public downloads; an external offline client joined the
-exact set and loaded 1,559 trainer records. The published `.mrpack` was imported
+and an [experimental public modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.3).
+The public.2 `.mrpack` pinned 19 public downloads; an external offline client joined the
+exact set and loaded 1,559 trainer records. The public.2 `.mrpack` was imported
 with Prism Launcher 12.0.0 and its 19 downloads matched their hashes. The
 imported client joined a local offline server, received the trainer snapshot
-and selected a starter. Full trainer battles, Mega, raids and authenticated
+and selected a starter. Public.3 updates RCT to fix malformed trainer ID
+render crashes, verified with the pack in a separate client and server. The
+public.3 `.mrpack` has not yet been imported in a launcher. Full trainer battles, Mega, raids and authenticated
 multiplayer remain unverified in this installation. Private test packages are separate and do not
 automatically include the latest public port commits.
 
