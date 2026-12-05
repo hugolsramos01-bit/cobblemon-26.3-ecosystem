@@ -40,7 +40,8 @@ Launcher 12.0.0 e os 19 arquivos baixados passaram na verificação de hashes.
 O cliente importado conectou a um servidor local offline, recebeu os dados dos
 treinadores e escolheu um inicial. A public.3 atualiza o RCT e corrige o crash com ID
 de treinador inválido, verificado com os mods em cliente e servidor isolados.
-A importação do `.mrpack` public.3 ainda precisa de teste. Batalhas completas com treinadores, Mega,
+O `.mrpack` public.3 também foi importado no Prism e os 19 JARs conferiram
+nos hashes. Batalhas completas com treinadores, Mega,
 raids e multiplayer autenticado ainda precisam ser testados nessa instalação.
 Os pacotes privados de teste são separados e não
 incorporam automaticamente cada atualização pública.
