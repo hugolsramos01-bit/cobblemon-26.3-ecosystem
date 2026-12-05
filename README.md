@@ -32,6 +32,12 @@ that every component is open source under the same terms.
 
 ## Getting started
 
+**Want the complete adventure?** Start with the [Aventura modpack release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.2)
+and its [installation guide](https://github.com/hugolsramos01-bit/aventura-modpack-26.3#install).
+For a single mod, choose its release from the table above and follow its own
+dependency instructions. The Aventura addon and the assembled modpack are
+separate downloads.
+
 The ports target **Minecraft Java 26.3**, **Fabric** and **Java 25**. Use the
 exact loader, API and addon versions documented by the individual project.
 For a server, every player and the server need matching builds; older 1.21.1
@@ -48,8 +54,11 @@ requires RCT API. Consult each project's README before combining versions.
 Aventura is an [addon with public source](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public)
 and an [experimental public modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.2).
 The `.mrpack` pins 19 public downloads; an external offline client joined the
-exact set and loaded 1,559 trainer records. Actual launcher import, client
-gameplay and authenticated multiplayer remain unverified. Private test packages are separate and do not
+exact set and loaded 1,559 trainer records. The published `.mrpack` was imported
+with Prism Launcher 12.0.0 and its 19 downloads matched their hashes. The
+imported client joined a local offline server, received the trainer snapshot
+and selected a starter. Full trainer battles, Mega, raids and authenticated
+multiplayer remain unverified in this installation. Private test packages are separate and do not
 automatically include the latest public port commits.
 
 The public Cobblemon source does not include private Pokémon audio. If you
@@ -77,4 +86,4 @@ Radical Cobblemon Trainers and its API are by [HDainester and contributors](http
 Each port retains the original project's notices; consult the individual
 repositories for complete attribution and license terms.
 
-Status last reviewed: 2 December 2026.
+Status last reviewed: 5 December 2026.

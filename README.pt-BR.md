@@ -21,6 +21,12 @@ requisitos, licença e resultados de teste em cada
 projeto. Os componentes têm licenças diferentes; código disponível não significa
 que todos usem uma licença open source equivalente.
 
+**Quer jogar o conjunto completo?** Comece pela [pré-release do modpack Aventura](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.2)
+e pelo [guia de instalação em português](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/blob/main/README.pt-BR.md).
+Para instalar apenas um mod, use a release correspondente na tabela e confira
+as dependências no repositório dele. O addon Aventura e o modpack completo são
+downloads separados.
+
 O Cobblemon é a base; Raid Dens também precisa do Asymmetric Battles, e RCT Mod
 precisa da RCT API. Cliente e servidor precisam de builds compatíveis e, quando
 indicado no projeto, exatamente iguais. Os arquivos feitos para 1.21.1 não são
@@ -29,8 +35,12 @@ intercambiáveis com os ports 26.3.
 O [**addon Aventura**](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public)
 tem código público e uma [pré-release experimental do modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.2).
 O `.mrpack` fixa 19 downloads públicos; um cliente offline externo conectou
-e carregou 1.559 treinadores. Ainda faltam validar a importação no launcher,
-o jogo no cliente e o multiplayer autenticado. Os pacotes privados de teste são separados e não
+e carregou 1.559 treinadores. O `.mrpack` publicado foi importado no Prism
+Launcher 12.0.0 e os 19 arquivos baixados passaram na verificação de hashes.
+O cliente importado conectou a um servidor local offline, recebeu os dados dos
+treinadores e escolheu um inicial. Batalhas completas com treinadores, Mega,
+raids e multiplayer autenticado ainda precisam ser testados nessa instalação.
+Os pacotes privados de teste são separados e não
 incorporam automaticamente cada atualização pública.
 
 O código público do Cobblemon não contém os áudios privados de Pokémon. Quem
