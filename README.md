@@ -16,7 +16,7 @@
 
 | Project | What it adds | Current public status |
 | --- | --- | --- |
-| [Cobblemon](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/tree/fabric/26.3-cobblemon-1.8.4) | Pokémon, battles and exploration | [1.8.4 pre-release](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/releases/tag/cobblemon-1.8.4-26.3-dev.1) |
+| [Cobblemon](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/tree/fabric/26.3-cobblemon-1.8.4) | Pokémon, battles and exploration | [1.8.4 pre-release](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/releases/tag/cobblemon-1.8.4-26.3-dev.2) |
 | [Asymmetric Battles API](https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port) | Battle formats used by addons | [1.5.1 pre-release](https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port/releases/tag/asymmetric-1.5.1-26.3-dev.1) |
 | [Raid Dens](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port) | Cooperative raid encounters | [0.14.4 pre-release](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port/releases/tag/raiddens-0.14.4-26.3-dev.4) |
 | [RCT API](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port) | Trainer battle and progression API | [0.16.2 pre-release](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port/releases/tag/rctapi-0.16.2-26.3-public.1) |
@@ -32,7 +32,7 @@ that every component is open source under the same terms.
 
 ## Getting started
 
-**Want the complete adventure?** Start with the [Aventura modpack release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.4)
+**Want the complete adventure?** Start with the [Aventura modpack release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.5)
 and its [installation guide](https://github.com/hugolsramos01-bit/aventura-modpack-26.3#install).
 For a single mod, choose its release from the table above and follow its own
 dependency instructions. The Aventura addon and the assembled modpack are
@@ -52,7 +52,7 @@ requires RCT API. Consult each project's README before combining versions.
 ## The adventure pack
 
 Aventura is an [addon with public source](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public)
-and an [experimental public modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.4).
+and an [experimental public modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.5).
 The public.2 `.mrpack` pinned 19 public downloads; an external offline client joined the
 exact set and loaded 1,559 trainer records. The public.2 `.mrpack` was imported
 with Prism Launcher 12.0.0 and its 19 downloads matched their hashes. The
@@ -95,3 +95,5 @@ Each port retains the original project's notices; consult the individual
 repositories for complete attribution and license terms.
 
 Status last reviewed: 6 December 2026.
+
+The public.5 pack updates Cobblemon to dev.2 to fix an owned Pokémon AI memory crash seen when starting a raid. The exact Cobblemon JAR passed a client/dedicated-server raid-start GameTest and a separate offline server startup with the public.4 server mod set. All 19 public.5 downloads passed hash verification. Importing public.5 in a launcher, completing the raid, trainer victory, Mega and authenticated multiplayer remain unverified for this exact pack.
