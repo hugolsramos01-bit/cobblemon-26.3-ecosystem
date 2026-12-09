@@ -9,7 +9,7 @@ mundos antes de testar.
 | --- | --- | --- |
 | [Cobblemon](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/tree/fabric/26.3-cobblemon-1.8.4) | Pokémon, batalhas e exploração | [Pré-release 1.8.4](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/releases/tag/cobblemon-1.8.4-26.3-dev.2) |
 | [Asymmetric Battles API](https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port) | Formatos de batalha para addons | [Pré-release 1.5.1](https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port/releases/tag/asymmetric-1.5.1-26.3-dev.1) |
-| [Raid Dens](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port) | Raids cooperativas | [Pré-release 0.14.4](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port/releases/tag/raiddens-0.14.4-26.3-dev.4) |
+| [Raid Dens](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port) | Raids cooperativas | [Pré-release 0.14.4](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port/releases/tag/raiddens-0.14.4-26.3-dev.5) |
 | [RCT API](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port) | API de treinadores e progressão | [Pré-release 0.16.2](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port/releases/tag/rctapi-0.16.2-26.3-public.1) |
 | [RCT Mod](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port) | Treinadores e progressão | [Pré-release 0.19.2](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port/releases/tag/rctmod-0.19.2-26.3-public.3) |
 | [Mega Showdown](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port) | Mega Evolução e outras mecânicas de batalha | [Pré-release 1.3.1](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port/releases/tag/mega-1.3.1-26.3-dev.2); cliente/servidor offline iniciaram; gameplay pendente |
@@ -62,3 +62,5 @@ repositório para assuntos que envolvam vários projetos ou o futuro modpack.
 Consulte o [README em inglês](README.md) para créditos e mais detalhes.
 
 A public.5 atualiza o Cobblemon para dev.2 e corrige um crash de memória da IA de Pokémon do jogador observado ao iniciar uma raid. O JAR exato passou em GameTest de início de batalha e iniciou num servidor offline separado com os mods de servidor da public.4. Os 19 downloads da public.5 passaram na verificação de hashes. Importação da public.5 em launcher, raid completa, vitória contra treinador, Mega e multiplayer autenticado continuam sem validação nesse pacote exato.
+
+O Raid Dens dev.5 corrige um crash no registro de provedores do Jade; o modpack public.5 ainda fixa o Raid Dens dev.4 e não inclui Jade.
