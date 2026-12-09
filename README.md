@@ -106,4 +106,4 @@ A disposable offline server started and stopped with the exact 17 public.6 serve
 
 On 9 December 2026, Prism Launcher 12.0.0 imported public.6 into a separate instance; the 19 installed JARs matched the manifest hashes. Gameplay in that instance remains to be validated.
 
-Public.7 marks JEI required on the server as well as the client. The imported public.6 client (identical JARs) disconnected during recipe synchronization with a server matching the public.6 manifest; it stayed connected and received 1,559 trainers after JEI was added to the server. Public.7 has not yet been imported and authenticated multiplayer remains unverified.
+Public.7 marks JEI required on the server as well as the client, fixing a recipe synchronization disconnect seen in public.6. Prism imported public.7 and its 19 client JARs matched the manifest. The imported client connected to an offline server with the 18 exact server JARs, received 1,559 trainers, selected a starter and started a trainer battle. Victory, a complete raid and Mega Evolution in this exact installed pack, as well as authenticated multiplayer, remain unverified.
