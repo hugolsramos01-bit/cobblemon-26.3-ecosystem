@@ -21,7 +21,7 @@ requisitos, licença e resultados de teste em cada
 projeto. Os componentes têm licenças diferentes; código disponível não significa
 que todos usem uma licença open source equivalente.
 
-**Quer jogar o conjunto completo?** Comece pela [pré-release do modpack Aventura](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.6)
+**Quer jogar o conjunto completo?** Comece pela [pré-release do modpack Aventura](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.7)
 e pelo [guia de instalação em português](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/blob/main/README.pt-BR.md).
 Para instalar apenas um mod, use a release correspondente na tabela e confira
 as dependências no repositório dele. O addon Aventura e o modpack completo são
@@ -33,7 +33,7 @@ indicado no projeto, exatamente iguais. Os arquivos feitos para 1.21.1 não são
 intercambiáveis com os ports 26.3.
 
 O [**addon Aventura**](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public)
-tem código público e uma [pré-release experimental do modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.6).
+tem código público e uma [pré-release experimental do modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.7).
 O `.mrpack` public.2 fixava 19 downloads públicos; um cliente offline externo conectou
 e carregou 1.559 treinadores. O `.mrpack` public.2 foi importado no Prism
 Launcher 12.0.0 e os 19 arquivos baixados passaram na verificação de hashes.
@@ -70,3 +70,5 @@ O modpack public.6 agora fixa Raid Dens dev.5. Os 19 downloads passaram na verif
 Um servidor offline descartável iniciou e encerrou com os 17 JARs de servidor exatos da public.6, conferidos com o manifesto; nenhum cliente conectou nessa verificação.
 
 Em 9 de dezembro de 2026, o Prism Launcher 12.0.0 importou a public.6 em uma instância separada; os 19 JARs instalados conferiram com os hashes do manifesto. A jogabilidade nessa instância ainda precisa ser validada.
+
+A public.7 marca JEI como necessário também no servidor. O cliente public.6 importado (com JARs idênticos) desconectou durante a sincronização de receitas com um servidor que seguia o manifesto public.6; ele permaneceu conectado e recebeu 1.559 treinadores após adicionar JEI ao servidor. A public.7 ainda não foi importada e o multiplayer autenticado continua sem validação.

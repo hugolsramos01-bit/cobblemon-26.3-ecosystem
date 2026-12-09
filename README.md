@@ -32,7 +32,7 @@ that every component is open source under the same terms.
 
 ## Getting started
 
-**Want the complete adventure?** Start with the [Aventura modpack release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.6)
+**Want the complete adventure?** Start with the [Aventura modpack release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.7)
 and its [installation guide](https://github.com/hugolsramos01-bit/aventura-modpack-26.3#install).
 For a single mod, choose its release from the table above and follow its own
 dependency instructions. The Aventura addon and the assembled modpack are
@@ -52,7 +52,7 @@ requires RCT API. Consult each project's README before combining versions.
 ## The adventure pack
 
 Aventura is an [addon with public source](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public)
-and an [experimental public modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.6).
+and an [experimental public modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.7).
 The public.2 `.mrpack` pinned 19 public downloads; an external offline client joined the
 exact set and loaded 1,559 trainer records. The public.2 `.mrpack` was imported
 with Prism Launcher 12.0.0 and its 19 downloads matched their hashes. The
@@ -105,3 +105,5 @@ The public.6 pack now pins Raid Dens dev.5. All 19 downloads passed hash verific
 A disposable offline server started and stopped with the exact 17 public.6 server-supported JARs, checked against the manifest; no client connected in that check.
 
 On 9 December 2026, Prism Launcher 12.0.0 imported public.6 into a separate instance; the 19 installed JARs matched the manifest hashes. Gameplay in that instance remains to be validated.
+
+Public.7 marks JEI required on the server as well as the client. The imported public.6 client (identical JARs) disconnected during recipe synchronization with a server matching the public.6 manifest; it stayed connected and received 1,559 trainers after JEI was added to the server. Public.7 has not yet been imported and authenticated multiplayer remains unverified.
