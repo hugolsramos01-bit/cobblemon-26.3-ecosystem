@@ -100,6 +100,8 @@ The public.5 pack updates Cobblemon to dev.2 to fix an owned Pokémon AI memory 
 
 Raid Dens dev.5 fixes a Jade provider registration crash; the public.5 pack still pins Raid Dens dev.4 and does not include Jade.
 
-The public.6 pack now pins Raid Dens dev.5. All 19 downloads passed hash verification; importing public.6 in a launcher and completing a raid remain pending.
+The public.6 pack now pins Raid Dens dev.5. All 19 downloads passed hash verification; completing a raid remains pending.
 
 A disposable offline server started and stopped with the exact 17 public.6 server-supported JARs, checked against the manifest; no client connected in that check.
+
+On 9 December 2026, Prism Launcher 12.0.0 imported public.6 into a separate instance; the 19 installed JARs matched the manifest hashes. Gameplay in that instance remains to be validated.

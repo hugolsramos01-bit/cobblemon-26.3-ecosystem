@@ -65,6 +65,8 @@ A public.5 atualiza o Cobblemon para dev.2 e corrige um crash de memória da IA 
 
 O Raid Dens dev.5 corrige um crash no registro de provedores do Jade; o modpack public.5 ainda fixa o Raid Dens dev.4 e não inclui Jade.
 
-O modpack public.6 agora fixa Raid Dens dev.5. Os 19 downloads passaram na verificação de hashes; a importação da public.6 no launcher e uma raid completa permanecem pendentes.
+O modpack public.6 agora fixa Raid Dens dev.5. Os 19 downloads passaram na verificação de hashes; uma raid completa permanece pendente.
 
 Um servidor offline descartável iniciou e encerrou com os 17 JARs de servidor exatos da public.6, conferidos com o manifesto; nenhum cliente conectou nessa verificação.
+
+Em 9 de dezembro de 2026, o Prism Launcher 12.0.0 importou a public.6 em uma instância separada; os 19 JARs instalados conferiram com os hashes do manifesto. A jogabilidade nessa instância ainda precisa ser validada.
