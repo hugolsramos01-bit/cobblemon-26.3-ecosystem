@@ -96,8 +96,10 @@ repositories for complete attribution and license terms.
 
 Status last reviewed: 6 December 2026.
 
-The public.5 pack updates Cobblemon to dev.2 to fix an owned Pokémon AI memory crash seen when starting a raid. The exact Cobblemon JAR passed a client/dedicated-server raid-start GameTest and a separate offline server startup with the public.4 server mod set. All 19 public.5 downloads passed hash verification. Importing public.5 in a launcher, completing the raid, trainer victory, Mega and authenticated multiplayer remain unverified for this exact pack.
+The public.5 pack updates Cobblemon to dev.2 to fix an owned Pokémon AI memory crash seen when starting a raid. The exact Cobblemon JAR passed a client/dedicated-server raid-start GameTest and a separate offline server startup with a similar server set using Mega Showdown dev.1 and two client-only mods. All 19 public.5 downloads passed hash verification. Importing public.5 in a launcher, completing the raid, trainer victory, Mega and authenticated multiplayer remain unverified for this exact pack.
 
 Raid Dens dev.5 fixes a Jade provider registration crash; the public.5 pack still pins Raid Dens dev.4 and does not include Jade.
 
 The public.6 pack now pins Raid Dens dev.5. All 19 downloads passed hash verification; importing public.6 in a launcher and completing a raid remain pending.
+
+A disposable offline server started and stopped with the exact 17 public.6 server-supported JARs, checked against the manifest; no client connected in that check.

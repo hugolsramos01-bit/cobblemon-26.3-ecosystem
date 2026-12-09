@@ -61,8 +61,10 @@ exatas, passos para reproduzir e logs ou imagens sem dados pessoais. Use este
 repositório para assuntos que envolvam vários projetos ou o futuro modpack.
 Consulte o [README em inglês](README.md) para créditos e mais detalhes.
 
-A public.5 atualiza o Cobblemon para dev.2 e corrige um crash de memória da IA de Pokémon do jogador observado ao iniciar uma raid. O JAR exato passou em GameTest de início de batalha e iniciou num servidor offline separado com os mods de servidor da public.4. Os 19 downloads da public.5 passaram na verificação de hashes. Importação da public.5 em launcher, raid completa, vitória contra treinador, Mega e multiplayer autenticado continuam sem validação nesse pacote exato.
+A public.5 atualiza o Cobblemon para dev.2 e corrige um crash de memória da IA de Pokémon do jogador observado ao iniciar uma raid. O JAR exato passou em GameTest de início de batalha e iniciou num servidor offline separado com um conjunto semelhante usando Mega Showdown dev.1 e dois mods exclusivos de cliente. Os 19 downloads da public.5 passaram na verificação de hashes. Importação da public.5 em launcher, raid completa, vitória contra treinador, Mega e multiplayer autenticado continuam sem validação nesse pacote exato.
 
 O Raid Dens dev.5 corrige um crash no registro de provedores do Jade; o modpack public.5 ainda fixa o Raid Dens dev.4 e não inclui Jade.
 
 O modpack public.6 agora fixa Raid Dens dev.5. Os 19 downloads passaram na verificação de hashes; a importação da public.6 no launcher e uma raid completa permanecem pendentes.
+
+Um servidor offline descartável iniciou e encerrou com os 17 JARs de servidor exatos da public.6, conferidos com o manifesto; nenhum cliente conectou nessa verificação.
