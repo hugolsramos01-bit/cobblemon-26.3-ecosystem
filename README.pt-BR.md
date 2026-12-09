@@ -21,7 +21,7 @@ requisitos, licença e resultados de teste em cada
 projeto. Os componentes têm licenças diferentes; código disponível não significa
 que todos usem uma licença open source equivalente.
 
-**Quer jogar o conjunto completo?** Comece pela [pré-release do modpack Aventura](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.5)
+**Quer jogar o conjunto completo?** Comece pela [pré-release do modpack Aventura](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.6)
 e pelo [guia de instalação em português](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/blob/main/README.pt-BR.md).
 Para instalar apenas um mod, use a release correspondente na tabela e confira
 as dependências no repositório dele. O addon Aventura e o modpack completo são
@@ -33,7 +33,7 @@ indicado no projeto, exatamente iguais. Os arquivos feitos para 1.21.1 não são
 intercambiáveis com os ports 26.3.
 
 O [**addon Aventura**](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public)
-tem código público e uma [pré-release experimental do modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.5).
+tem código público e uma [pré-release experimental do modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.6).
 O `.mrpack` public.2 fixava 19 downloads públicos; um cliente offline externo conectou
 e carregou 1.559 treinadores. O `.mrpack` public.2 foi importado no Prism
 Launcher 12.0.0 e os 19 arquivos baixados passaram na verificação de hashes.
@@ -64,3 +64,5 @@ Consulte o [README em inglês](README.md) para créditos e mais detalhes.
 A public.5 atualiza o Cobblemon para dev.2 e corrige um crash de memória da IA de Pokémon do jogador observado ao iniciar uma raid. O JAR exato passou em GameTest de início de batalha e iniciou num servidor offline separado com os mods de servidor da public.4. Os 19 downloads da public.5 passaram na verificação de hashes. Importação da public.5 em launcher, raid completa, vitória contra treinador, Mega e multiplayer autenticado continuam sem validação nesse pacote exato.
 
 O Raid Dens dev.5 corrige um crash no registro de provedores do Jade; o modpack public.5 ainda fixa o Raid Dens dev.4 e não inclui Jade.
+
+O modpack public.6 agora fixa Raid Dens dev.5. Os 19 downloads passaram na verificação de hashes; a importação da public.6 no launcher e uma raid completa permanecem pendentes.

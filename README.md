@@ -32,7 +32,7 @@ that every component is open source under the same terms.
 
 ## Getting started
 
-**Want the complete adventure?** Start with the [Aventura modpack release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.5)
+**Want the complete adventure?** Start with the [Aventura modpack release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.6)
 and its [installation guide](https://github.com/hugolsramos01-bit/aventura-modpack-26.3#install).
 For a single mod, choose its release from the table above and follow its own
 dependency instructions. The Aventura addon and the assembled modpack are
@@ -52,7 +52,7 @@ requires RCT API. Consult each project's README before combining versions.
 ## The adventure pack
 
 Aventura is an [addon with public source](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public)
-and an [experimental public modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.5).
+and an [experimental public modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.6).
 The public.2 `.mrpack` pinned 19 public downloads; an external offline client joined the
 exact set and loaded 1,559 trainer records. The public.2 `.mrpack` was imported
 with Prism Launcher 12.0.0 and its 19 downloads matched their hashes. The
@@ -99,3 +99,5 @@ Status last reviewed: 6 December 2026.
 The public.5 pack updates Cobblemon to dev.2 to fix an owned Pokémon AI memory crash seen when starting a raid. The exact Cobblemon JAR passed a client/dedicated-server raid-start GameTest and a separate offline server startup with the public.4 server mod set. All 19 public.5 downloads passed hash verification. Importing public.5 in a launcher, completing the raid, trainer victory, Mega and authenticated multiplayer remain unverified for this exact pack.
 
 Raid Dens dev.5 fixes a Jade provider registration crash; the public.5 pack still pins Raid Dens dev.4 and does not include Jade.
+
+The public.6 pack now pins Raid Dens dev.5. All 19 downloads passed hash verification; importing public.6 in a launcher and completing a raid remain pending.
