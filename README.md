@@ -32,7 +32,7 @@ that every component is open source under the same terms.
 
 ## Getting started
 
-**Want the complete adventure?** Start with the [Aventura modpack release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.7)
+**Want the complete adventure?** Start with the [Aventura modpack release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.8)
 and its [installation guide](https://github.com/hugolsramos01-bit/aventura-modpack-26.3#install).
 For a single mod, choose its release from the table above and follow its own
 dependency instructions. The Aventura addon and the assembled modpack are
@@ -52,7 +52,7 @@ requires RCT API. Consult each project's README before combining versions.
 ## The adventure pack
 
 Aventura is an [addon with public source](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public)
-and an [experimental public modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.7).
+and an [experimental public modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.8).
 The public.2 `.mrpack` pinned 19 public downloads; an external offline client joined the
 exact set and loaded 1,559 trainer records. The public.2 `.mrpack` was imported
 with Prism Launcher 12.0.0 and its 19 downloads matched their hashes. The
@@ -109,3 +109,5 @@ On 9 December 2026, Prism Launcher 12.0.0 imported public.6 into a separate inst
 Public.7 marks JEI required on the server as well as the client, fixing a recipe synchronization disconnect seen in public.6. Prism imported public.7 and its 19 client JARs matched the manifest. The imported client connected to an offline server with the 18 exact server JARs, received 1,559 trainers, selected a starter and defeated a trainer with a command-created level 100 Pokémon. It entered a command-created raid arena, but the battle did not start in that automation attempt. A complete raid and Mega Evolution in this exact installed pack, as well as authenticated multiplayer, remain unverified.
 
 In a separate development GameTest loading the 19 public.7 JARs, Mega Evolution passed through the battle GUI, a Showdown turn, victory and reversion. Another client-to-test-server check opened a Zubat den and started a raid battle by sending its challenge packet. An initial in-process run logged trainer initialization exceptions; after fixing test-only server bridge timing, the scenarios passed and 1,559 trainers registered. Another run invoked the party-send keybind release handler and opened the raid battle. This simulates that handler, not a physical keypress, and does not test raid victory or rewards. Authenticated multiplayer remains pending.
+
+Public.8 updates Asymmetric Battles to dev.2 to fix a crash when selecting a raid move. An offline separate-process client/server test with the candidate reached raid victory and an item reward; the saved player inventory contained a raid pouch. The public.8 archive itself still needs launcher import and authenticated multiplayer testing.

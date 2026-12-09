@@ -21,7 +21,7 @@ requisitos, licença e resultados de teste em cada
 projeto. Os componentes têm licenças diferentes; código disponível não significa
 que todos usem uma licença open source equivalente.
 
-**Quer jogar o conjunto completo?** Comece pela [pré-release do modpack Aventura](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.7)
+**Quer jogar o conjunto completo?** Comece pela [pré-release do modpack Aventura](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.8)
 e pelo [guia de instalação em português](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/blob/main/README.pt-BR.md).
 Para instalar apenas um mod, use a release correspondente na tabela e confira
 as dependências no repositório dele. O addon Aventura e o modpack completo são
@@ -33,7 +33,7 @@ indicado no projeto, exatamente iguais. Os arquivos feitos para 1.21.1 não são
 intercambiáveis com os ports 26.3.
 
 O [**addon Aventura**](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public)
-tem código público e uma [pré-release experimental do modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.7).
+tem código público e uma [pré-release experimental do modpack](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.8).
 O `.mrpack` public.2 fixava 19 downloads públicos; um cliente offline externo conectou
 e carregou 1.559 treinadores. O `.mrpack` public.2 foi importado no Prism
 Launcher 12.0.0 e os 19 arquivos baixados passaram na verificação de hashes.
@@ -74,3 +74,5 @@ Em 9 de dezembro de 2026, o Prism Launcher 12.0.0 importou a public.6 em uma ins
 A public.7 marca JEI como necessário também no servidor, corrigindo uma desconexão na sincronização de receitas observada na public.6. O Prism importou a public.7 e os 19 JARs de cliente conferiram com o manifesto. O cliente importado conectou a um servidor offline com os 18 JARs exatos de servidor, recebeu 1.559 treinadores, escolheu um inicial e derrotou uma treinadora usando Pokémon de nível 100 criado por comando. Entrou numa arena de raid criada por comando, mas a batalha não iniciou nessa tentativa de automação. Raid completa e Mega Evolução nesse pacote instalado exato, além de multiplayer autenticado, continuam sem validação.
 
 Em um GameTest de desenvolvimento separado que carregou os 19 JARs da public.7, a Mega Evolução passou pela interface de batalha, turno no Showdown, vitória e reversão. Outro teste cliente-servidor abriu uma toca de Zubat e iniciou uma batalha de raid enviando o pacote de desafio. A primeira execução no servidor de teste registrou exceções ao inicializar treinadores; após ajustar o momento de criação da ponte exclusiva do teste, os cenários passaram e 1.559 treinadores foram registrados. Outra execução chamou a rotina de soltura da tecla de enviar Pokémon e abriu o combate. Isso simula essa rotina, não uma pressão física da tecla, e não testa vitória ou recompensas da raid. Multiplayer autenticado continua pendente.
+
+A public.8 atualiza Asymmetric Battles para dev.2 e corrige um crash ao escolher golpe na raid. Um teste offline com cliente e servidor em processos separados chegou à vitória e à recompensa em item; o inventário salvo continha uma bolsa de raid. O arquivo public.8 ainda precisa ser importado em launcher e testado em multiplayer autenticado.
