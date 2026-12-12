@@ -40,7 +40,7 @@ A [**public.8**](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/rele
 | --- | --- |
 | Instalação | O Prism importou a public.8; os 19 JARs instalados conferiram com o manifesto. O cliente importado conectou a servidor dedicado offline e recebeu 1.559 treinadores. |
 | Inicial e treinador | O cliente public.7 importado conectou a um servidor dedicado offline, escolheu um inicial e venceu uma treinadora com um Pokémon de teste. |
-| Mega Evolução | Um GameTest de cliente com os JARs da public.7 verificou Mega pela interface, turno de batalha, vitória e reversão. |
+| Mega Evolução | Um GameTest de cliente com os JARs instalados da public.8 verificou Mega pela interface, turno de batalha, vitória e reversão. |
 | Raid | Cliente e servidor offline em processos separados, usando a public.7 com a correção de Asymmetric da public.8, derrotaram um Zubat e obtiveram recompensa em item com um auxiliar de teste no cliente. |
 | Falta testar | Pressão física da tecla, recompensa de captura, multiplayer autenticado e raids com dois jogadores. |
 
