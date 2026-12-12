@@ -38,11 +38,11 @@ A [**public.8**](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/rele
 
 | Cenário | O que foi verificado |
 | --- | --- |
-| Instalação | Os hashes dos 19 downloads da public.8 foram conferidos; a importação dela em launcher está pendente. A public.7 foi importada no Prism. |
+| Instalação | O Prism importou a public.8; os 19 JARs instalados conferiram com o manifesto. O cliente importado conectou a servidor dedicado offline e recebeu 1.559 treinadores. |
 | Inicial e treinador | O cliente public.7 importado conectou a um servidor dedicado offline, escolheu um inicial e venceu uma treinadora com um Pokémon de teste. |
 | Mega Evolução | Um GameTest de cliente com os JARs da public.7 verificou Mega pela interface, turno de batalha, vitória e reversão. |
 | Raid | Cliente e servidor offline em processos separados, usando a public.7 com a correção de Asymmetric da public.8, derrotaram um Zubat e obtiveram recompensa em item com um auxiliar de teste no cliente. |
-| Falta testar | Importação da public.8 no launcher, pressão física da tecla, recompensa de captura, multiplayer autenticado e raids com dois jogadores. |
+| Falta testar | Pressão física da tecla, recompensa de captura, multiplayer autenticado e raids com dois jogadores. |
 
 Os pacotes privados de teste são separados e não recebem automaticamente as atualizações públicas. O código público do Cobblemon não contém os áudios privados de Pokémon. O [guia opcional de sons ambientes](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/blob/fabric/26.3-cobblemon-1.8.4/docs/custom-pokemon-ambience.md) explica como adicionar áudios que você tenha autorização para usar.
 
