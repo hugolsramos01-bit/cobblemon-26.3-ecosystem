@@ -41,8 +41,10 @@ A [**public.8**](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/rele
 | Instalação | O Prism importou a public.8; os 19 JARs instalados conferiram com o manifesto. O cliente importado conectou a servidor dedicado offline e recebeu 1.559 treinadores. |
 | Inicial e treinador | O cliente public.8 importado conectou a um servidor dedicado offline e venceu uma treinadora com Pokémon de teste no nível 100. A escolha de inicial foi verificada no cliente public.7 importado. |
 | Mega Evolução | Um GameTest de cliente com os JARs instalados da public.8 verificou Mega pela interface, turno de batalha, vitória e reversão. |
-| Raid | Cliente e servidor offline em processos separados, usando a public.7 com a correção de Asymmetric da public.8, derrotaram um Zubat e obtiveram recompensa em item com um auxiliar de teste no cliente. |
+| Raid | Cliente e servidor offline em processos separados, usando os JARs exatos da public.8, derrotaram um Zubat e gravaram uma bolsa de raid com um auxiliar de teste no cliente. |
 | Falta testar | Pressão física da tecla, recompensa de captura, multiplayer autenticado e raids com dois jogadores. |
+
+O [guia de montagem local](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/blob/main/README.pt-BR.md#montagem-local-para-curseforge-e-servidor) cria um ZIP no formato CurseForge e outro para o servidor. A importação desse ZIP no aplicativo CurseForge ainda não foi testada; confira as licenças dos componentes antes de redistribuir os arquivos gerados.
 
 Os pacotes privados de teste são separados e não recebem automaticamente as atualizações públicas. O código público do Cobblemon não contém os áudios privados de Pokémon. O [guia opcional de sons ambientes](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/blob/fabric/26.3-cobblemon-1.8.4/docs/custom-pokemon-ambience.md) explica como adicionar áudios que você tenha autorização para usar.
 

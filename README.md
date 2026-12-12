@@ -58,8 +58,10 @@ requires RCT API. Consult each project's README before combining versions.
 | Installation | Prism imported public.8; its 19 installed JARs matched the manifest. The imported client connected to an offline dedicated server and received 1,559 trainers. |
 | Starter and trainer | The Prism-imported public.8 client connected to an offline dedicated server and won a trainer battle with a level-100 test Pokémon. Starter selection was checked in the imported public.7 client. |
 | Mega Evolution | A client GameTest with the installed public.8 JARs checked a GUI-selected Mega Evolution, a battle turn, victory and reversion. |
-| Raid | Separate offline client/server processes using public.7 plus the public.8 Asymmetric fix defeated a Zubat and obtained an item reward, with a test-only client helper. |
+| Raid | Separate offline client/server processes using the exact public.8 JARs defeated a Zubat and saved a raid pouch, with a test-only client helper. |
 | Still to test | Physical keypress, Pokémon capture reward, authenticated multiplayer and two-player raids. |
+
+The [local assembly guide](https://github.com/hugolsramos01-bit/aventura-modpack-26.3#local-curseforge-and-server-assembly) can create a CurseForge-format ZIP and matching server ZIP. The generated CurseForge ZIP has not yet been tested in the CurseForge app; check component redistribution terms before sharing the generated archives.
 
 Private test packages are separate and do not automatically receive public updates. The public Cobblemon source does not contain the user's private Pokémon audio. The [optional ambience guide](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/blob/fabric/26.3-cobblemon-1.8.4/docs/custom-pokemon-ambience.md) explains how to supply audio you are authorized to use.
 
