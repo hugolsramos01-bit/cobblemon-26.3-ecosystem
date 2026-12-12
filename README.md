@@ -56,7 +56,7 @@ requires RCT API. Consult each project's README before combining versions.
 | Scenario | What has been checked |
 | --- | --- |
 | Installation | Prism imported public.8; its 19 installed JARs matched the manifest. The imported client connected to an offline dedicated server and received 1,559 trainers. |
-| Starter and trainer | A Prism-imported public.7 client connected to an offline dedicated server, selected a starter and won a trainer battle with a test Pokémon. |
+| Starter and trainer | The Prism-imported public.8 client connected to an offline dedicated server and won a trainer battle with a level-100 test Pokémon. Starter selection was checked in the imported public.7 client. |
 | Mega Evolution | A client GameTest with the installed public.8 JARs checked a GUI-selected Mega Evolution, a battle turn, victory and reversion. |
 | Raid | Separate offline client/server processes using public.7 plus the public.8 Asymmetric fix defeated a Zubat and obtained an item reward, with a test-only client helper. |
 | Still to test | Physical keypress, Pokémon capture reward, authenticated multiplayer and two-player raids. |
