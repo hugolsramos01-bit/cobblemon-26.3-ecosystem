@@ -21,7 +21,7 @@
 | [Raid Dens](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port) | Cooperative raid encounters | [0.14.4 pre-release](https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port/releases/tag/raiddens-0.14.4-26.3-dev.5) |
 | [RCT API](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port) | Trainer battle and progression API | [0.16.2 pre-release](https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port/releases/tag/rctapi-0.16.2-26.3-public.1) |
 | [Radical Cobblemon Trainers](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port) | Trainers and progression | [0.19.2 pre-release](https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port/releases/tag/rctmod-0.19.2-26.3-public.3) |
-| [Mega Showdown](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port) | Mega Evolution and other battle mechanics | [1.3.1 pre-release](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port/releases/tag/mega-1.3.1-26.3-dev.2); Mega Evolution tested, see limitations |
+| [Mega Showdown](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port) | Mega Evolution and other battle mechanics | [1.3.1 pre-release](https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port/releases/tag/mega-1.3.1-26.3-dev.4-resource-candidate); Mega Evolution tested, see limitations |
 | [Aventura addon](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public) | Sanctuaries, gyms and encounters | [0.7.0 pre-release](https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public/releases/tag/aventura-0.7.0-26.3-dev.1) |
 
 **Source candidate** means code can be reviewed and built; it does not mean a
@@ -32,7 +32,7 @@ that every component is open source under the same terms.
 
 ## Getting started
 
-**Want the complete adventure?** Start with the [Aventura modpack release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.8)
+**Want the complete adventure?** Start with the [Aventura modpack release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.9)
 and its [installation guide](https://github.com/hugolsramos01-bit/aventura-modpack-26.3#install).
 For a single mod, choose its release from the table above and follow its own
 dependency instructions. The Aventura addon and the assembled modpack are
@@ -51,7 +51,7 @@ requires RCT API. Consult each project's README before combining versions.
 
 ## The adventure pack
 
-[**Aventura public.8**](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.8) fixes a raid target-selection crash in public.7. It pins 19 downloadable mods; the archive itself does not contain them. JEI is required on the client and dedicated server.
+[**Aventura public.9**](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.9) adds Mega sound-registration and Wishing Weald palette fixes. Public.8 fixed a raid target-selection crash in public.7. It pins 19 downloadable mods; the archive itself does not contain them. JEI is required on the client and dedicated server.
 
 | Scenario | What has been checked |
 | --- | --- |
@@ -59,6 +59,7 @@ requires RCT API. Consult each project's README before combining versions.
 | Starter and trainer | The Prism-imported public.8 client connected to an offline dedicated server and won a trainer battle with a level-100 test Pokémon. Starter selection was checked in the imported public.7 client. |
 | Mega Evolution | A client GameTest with the installed public.8 JARs checked a GUI-selected Mega Evolution, a battle turn, victory and reversion. |
 | Raid | Separate offline client/server processes using the exact public.8 JARs defeated a Zubat and saved a raid pouch, with a test-only client helper. |
+| public.9 raid | Exact locally assembled public.9 client and server defeated Zubat and saved a raid pouch with a test helper. |
 | Still to test | Physical keypress, Pokémon capture reward, authenticated multiplayer and two-player raids. |
 
 The [local assembly guide](https://github.com/hugolsramos01-bit/aventura-modpack-26.3#local-curseforge-and-server-assembly) can create a CurseForge-format ZIP and matching server ZIP. The generated CurseForge ZIP has not yet been tested in the CurseForge app; check component redistribution terms before sharing the generated archives.
@@ -87,4 +88,4 @@ Radical Cobblemon Trainers and its API are by [HDainester and contributors](http
 Each port retains the original project's notices; consult the individual
 repositories for complete attribution and license terms.
 
-Status last reviewed: 9 December 2026.
+Status last reviewed: 19 December 2026.
